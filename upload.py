@@ -9,11 +9,13 @@ def normalize_server_url(url: str):
         url = url + "/upload"              # upload 추가
     return url
 
-def upload_to_server(item_name):
+def upload_to_server(item_name, data_dir = None):
     cfg = setting.load_settings()
     server_url = cfg["SERVER_URL"]
-    data_dir = cfg.get("PATH", "C:\\bujachart")
+    if data_dir is None:
+        data_dir = cfg.get("PATH", "C:\\bujachart")
     upload_to_server2(item_name, server_url, data_dir)
+
 
 def upload_to_server2(item_name, server_url, data_dir):
     
@@ -49,7 +51,7 @@ def main():
         return
 
     for item in items:
-        upload_to_server(item, server_url, data_dir)
+        upload_to_server2(item, server_url, data_dir)
 
 if __name__ == "__main__":
     main()

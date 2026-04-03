@@ -33,7 +33,7 @@ def activate_window(title_keyword="영웅문"):
     win32gui.SetForegroundWindow(hwnd)
     return True
 
-def run_app():
+def main():
     print(f"[작업 실행] 작업 스케줄러 Task 실행: {TASK_NAME}")
 
     # schtasks 실행
@@ -69,4 +69,4 @@ def run_app():
 
 
 if __name__ == "__main__":
-    run_app()
+    main()

@@ -9,7 +9,7 @@ import tkinter as tk
 # =========================================================
 # 0) 사용자 입력
 # =========================================================
-keys = ["Gold", "CrudeOil", "EuroFX"]
+keys = ["Gold", "CrudeOil", "MiniSP500"]
 
 URL_SMV = [
     f"https://buja.tim.pe.kr/daydb?key={keys[0]}",
